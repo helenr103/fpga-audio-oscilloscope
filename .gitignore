@@ -1,0 +1,19 @@
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.sof
+*.pof
+*.jdi
+*.map.*
+*.fit.*
+*.sta.*
+*.pin
+*.done
