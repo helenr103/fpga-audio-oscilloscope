@@ -24,3 +24,18 @@
 *.sta.*
 *.pin
 *.done
+
+# Platform Designer editor files
+.qsys_edit/
+
+# Backup files
+*~
+
+# Generated reports
+*_summary.csv
+*_all_pins.txt
+
+# Generated documentation / report files
+*.html
+*.cmp
+*.spd

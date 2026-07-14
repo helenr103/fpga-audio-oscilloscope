@@ -18,6 +18,8 @@ library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
+library hps_system;
+
 entity audio_scope_top is
   port(
     CLOCK_50      : in    std_logic;
@@ -47,7 +49,24 @@ entity audio_scope_top is
     AUD_DACDAT    : out   std_logic;   -- DAC serial data (line-out echo)
     -- I2C control bus (shared audio/TV; FPGA owns it by default)
     FPGA_I2C_SCLK : out   std_logic;
-    FPGA_I2C_SDAT : inout std_logic
+    FPGA_I2C_SDAT : inout std_logic;
+	 -- NEW HPS DDR3 interface
+    HPS_DDR_ADDR       : out std_logic_vector(12 downto 0);
+    HPS_DDR_BA         : out std_logic_vector(2 downto 0);
+    HPS_DDR_CK         : out std_logic;
+    HPS_DDR_CK_N       : out std_logic;
+    HPS_DDR_CKE        : out std_logic;
+    HPS_DDR_CS_N       : out std_logic;
+    HPS_DDR_RAS_N      : out std_logic;
+    HPS_DDR_CAS_N      : out std_logic;
+    HPS_DDR_WE_N       : out std_logic;
+    HPS_DDR_RESET_N    : out std_logic;
+    HPS_DDR_DQ         : inout std_logic_vector(7 downto 0);
+    HPS_DDR_DQS        : inout std_logic;
+    HPS_DDR_DQS_N      : inout std_logic;
+    HPS_DDR_ODT        : out std_logic;
+    HPS_DDR_DM         : out std_logic;
+    HPS_DDR_RZQ        : in std_logic
   );
 end entity;
 
@@ -201,4 +220,30 @@ begin
   LEDR(2)          <= triggered;
   LEDR(8 downto 3) <= (others => '0');
   LEDR(9)          <= codec_done;
+  
+   -- ---- HPS system ----
+  hps_inst : entity hps_system.hps_system
+    port map(
+		-- Clock
+      clk_clk => CLOCK_50,
+      -- DDR3 memory connections
+      memory_mem_a       => HPS_DDR_ADDR,
+      memory_mem_ba      => HPS_DDR_BA,
+      memory_mem_ck      => HPS_DDR_CK,
+      memory_mem_ck_n    => HPS_DDR_CK_N,
+      memory_mem_cke     => HPS_DDR_CKE,
+      memory_mem_cs_n    => HPS_DDR_CS_N,
+      memory_mem_ras_n   => HPS_DDR_RAS_N,
+      memory_mem_cas_n   => HPS_DDR_CAS_N,
+      memory_mem_we_n    => HPS_DDR_WE_N,
+      memory_mem_reset_n => HPS_DDR_RESET_N,
+      memory_mem_dq      => HPS_DDR_DQ,
+      memory_mem_dqs     => HPS_DDR_DQS,
+      memory_mem_dqs_n   => HPS_DDR_DQS_N,
+      memory_mem_odt     => HPS_DDR_ODT,
+      memory_mem_dm      => HPS_DDR_DM,
+      memory_oct_rzqin   => HPS_DDR_RZQ
+	);
+
+  
 end architecture;

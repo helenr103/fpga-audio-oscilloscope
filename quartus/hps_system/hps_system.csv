@@ -1,0 +1,23 @@
+# system info hps_system on 2026.07.12.23:54:24
+system_info:
+name,value
+DEVICE,5CSEMA5F31C6
+DEVICE_FAMILY,Cyclone V
+GENERATION_ID,1783914839
+#
+#
+# Files generated for hps_system on 2026.07.12.23:54:24
+files:
+filepath,kind,attributes,module,is_top
+simulation/hps_system.vhd,VHDL,,hps_system,true
+simulation/submodules/hps_system_hps_0.v,VERILOG,,hps_system_hps_0,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+hps_system.hps_0,hps_system_hps_0
+hps_system.hps_0.fpga_interfaces,hps_system_hps_0_fpga_interfaces
+hps_system.hps_0.hps_io,hps_system_hps_0_hps_io
+hps_system.simple_reg_0,hps_system_simple_reg_0
+hps_system.mm_interconnect_0,hps_system_mm_interconnect_0
+hps_system.rst_controller,altera_reset_controller
