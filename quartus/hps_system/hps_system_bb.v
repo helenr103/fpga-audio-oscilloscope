@@ -1,5 +1,6 @@
 
 module hps_system (
+	clk_clk,
 	memory_mem_a,
 	memory_mem_ba,
 	memory_mem_ck,
@@ -15,9 +16,9 @@ module hps_system (
 	memory_mem_dqs_n,
 	memory_mem_odt,
 	memory_mem_dm,
-	memory_oct_rzqin,
-	clk_clk);	
+	memory_oct_rzqin);	
 
+	input		clk_clk;
 	output	[12:0]	memory_mem_a;
 	output	[2:0]	memory_mem_ba;
 	output		memory_mem_ck;
@@ -34,5 +35,4 @@ module hps_system (
 	output		memory_mem_odt;
 	output		memory_mem_dm;
 	input		memory_oct_rzqin;
-	input		clk_clk;
 endmodule

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <EnsembleReport name="hps_system" kind="system" version="18.1" fabric="QSYS">
  <!-- Format version 18.1 625 (Future versions may contain additional information.) -->
- <!-- 2026.07.13.17:11:28 -->
+ <!-- 2026.07.20.00:15:03 -->
  <!-- A collection of modules and connections -->
  <parameter name="clockCrossingAdapter">
   <type>com.altera.sopcmodel.ensemble.EClockAdapter</type>
@@ -53,7 +53,7 @@
  </parameter>
  <parameter name="generationId">
   <type>int</type>
-  <value>1783976999</value>
+  <value>1784520808</value>
   <derived>false</derived>
   <enabled>true</enabled>
   <visible>true</visible>
@@ -41824,5 +41824,5 @@ parameters are a RESULT of the module parameters. -->
   <version>18.1</version>
  </plugin>
  <reportVersion>18.1 625</reportVersion>
- <uniqueIdentifier>C49DED19FFE40000019F5D50F85A</uniqueIdentifier>
+ <uniqueIdentifier>C49DED19FFE40000019F7DBAE3EC</uniqueIdentifier>
 </EnsembleReport>

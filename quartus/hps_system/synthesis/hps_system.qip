@@ -2,10 +2,10 @@ set_global_assignment -entity "hps_system" -library "hps_system" -name IP_TOOL_N
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_TOOL_VERSION "18.1"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_TOOL_ENV "Qsys"
 set_global_assignment -library "hps_system" -name SOPCINFO_FILE [file join $::quartus(qip_path) "../../hps_system.sopcinfo"]
-set_global_assignment -entity "hps_system" -library "hps_system" -name SLD_INFO "QSYS_NAME hps_system HAS_SOPCINFO 1 GENERATION_ID 1783976999"
+set_global_assignment -entity "hps_system" -library "hps_system" -name SLD_INFO "QSYS_NAME hps_system HAS_SOPCINFO 1 GENERATION_ID 1784520808"
 set_global_assignment -library "hps_system" -name MISC_FILE [file join $::quartus(qip_path) "../hps_system.cmp"]
 set_global_assignment -library "hps_system" -name SLD_FILE [file join $::quartus(qip_path) "hps_system.regmap"]
-set_global_assignment -library "hps_system" -name MISC_FILE [file join $::quartus(qip_path) "../../C"]
+set_global_assignment -library "hps_system" -name MISC_FILE [file join $::quartus(qip_path) "../../output_files/C"]
 set_global_assignment -library "hps_system" -name MISC_FILE [file join $::quartus(qip_path) "hps_system_hps_0_hps.svd"]
 set_global_assignment -library "hps_system" -name SLD_FILE [file join $::quartus(qip_path) "hps_system.debuginfo"]
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_TARGETED_DEVICE_FAMILY "Cyclone V"
@@ -18,7 +18,7 @@ set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPON
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_REPORT_HIERARCHY "On"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_INTERNAL "Off"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_VERSION "MS4w"
-set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19HRU5FUkFUSU9OX0lE::MTc4Mzk3Njk5OQ==::QXV0byBHRU5FUkFUSU9OX0lE"
+set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19HRU5FUkFUSU9OX0lE::MTc4NDUyMDgwOA==::QXV0byBHRU5FUkFUSU9OX0lE"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfRkFNSUxZ::Q3ljbG9uZSBW::QXV0byBERVZJQ0VfRkFNSUxZ"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNTRU1BNUYzMUM2::QXV0byBERVZJQ0U="
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfU1BFRURHUkFERQ==::Ng==::QXV0byBERVZJQ0VfU1BFRURHUkFERQ=="
