@@ -2,7 +2,7 @@ set_global_assignment -entity "hps_system" -library "hps_system" -name IP_TOOL_N
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_TOOL_VERSION "18.1"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_TOOL_ENV "Qsys"
 set_global_assignment -library "hps_system" -name SOPCINFO_FILE [file join $::quartus(qip_path) "../../hps_system.sopcinfo"]
-set_global_assignment -entity "hps_system" -library "hps_system" -name SLD_INFO "QSYS_NAME hps_system HAS_SOPCINFO 1 GENERATION_ID 1784520808"
+set_global_assignment -entity "hps_system" -library "hps_system" -name SLD_INFO "QSYS_NAME hps_system HAS_SOPCINFO 1 GENERATION_ID 1784768400"
 set_global_assignment -library "hps_system" -name MISC_FILE [file join $::quartus(qip_path) "../hps_system.cmp"]
 set_global_assignment -library "hps_system" -name SLD_FILE [file join $::quartus(qip_path) "hps_system.regmap"]
 set_global_assignment -library "hps_system" -name MISC_FILE [file join $::quartus(qip_path) "../../output_files/C"]
@@ -18,7 +18,7 @@ set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPON
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_REPORT_HIERARCHY "On"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_INTERNAL "Off"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_VERSION "MS4w"
-set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19HRU5FUkFUSU9OX0lE::MTc4NDUyMDgwOA==::QXV0byBHRU5FUkFUSU9OX0lE"
+set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19HRU5FUkFUSU9OX0lE::MTc4NDc2ODQwMA==::QXV0byBHRU5FUkFUSU9OX0lE"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfRkFNSUxZ::Q3ljbG9uZSBW::QXV0byBERVZJQ0VfRkFNSUxZ"
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0U=::NUNTRU1BNUYzMUM2::QXV0byBERVZJQ0U="
 set_global_assignment -entity "hps_system" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVVUT19ERVZJQ0VfU1BFRURHUkFERQ==::Ng==::QXV0byBERVZJQ0VfU1BFRURHUkFERQ=="
@@ -253,7 +253,7 @@ set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hp
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_DESCRIPTION "Um91dGVzIGNvbW1hbmQgcGFja2V0cyBmcm9tIHRoZSBtYXN0ZXIgdG8gdGhlIHNsYXZlIGFuZCByZXNwb25zZSBwYWNrZXRzIGZyb20gdGhlIHNsYXZlIHRvIHRoZSBtYXN0ZXIu"
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "REVTVElOQVRJT05fSUQ=::MA==::RGVzdGluYXRpb24gSUQ="
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "Q0hBTk5FTF9JRA==::MQ==::QmluYXJ5IENoYW5uZWwgU3RyaW5n"
-set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "VFlQRV9PRl9UUkFOU0FDVElPTg==::cmVhZA==::VHlwZSBvZiBUcmFuc2FjdGlvbg=="
+set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "VFlQRV9PRl9UUkFOU0FDVElPTg==::Ym90aA==::VHlwZSBvZiBUcmFuc2FjdGlvbg=="
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "U1RBUlRfQUREUkVTUw==::MHgw::U3RhcnQgYWRkcmVzc2VzIChpbmNsdXNpdmUp"
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "RU5EX0FERFJFU1M=::MHgxMA==::RW5kIGFkZHJlc3NlcyAoZXhjbHVzaXZlKQ=="
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "Tk9OX1NFQ1VSRURfVEFH::MQ==::Tm9uLXNlY3VyZWQgdGFncw=="
@@ -269,7 +269,7 @@ set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hp
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "UEtUX1RSQU5TX1JFQUQ=::NjA=::UGFja2V0IHJlYWQgdHJhbnNhY3Rpb24gZmllbGQgaW5kZXg="
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "U1RfREFUQV9X::MTEy::U3RyZWFtaW5nIGRhdGEgd2lkdGg="
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "U1RfQ0hBTk5FTF9X::Mg==::U3RyZWFtaW5nIGNoYW5uZWwgd2lkdGg="
-set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "U0xBVkVTX0lORk8=::MDoxOjB4MDoweDEwOnJlYWQ6MTowOjA6MQ==::U0xBVkVTX0lORk8="
+set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "U0xBVkVTX0lORk8=::MDoxOjB4MDoweDEwOmJvdGg6MTowOjA6MQ==::U0xBVkVTX0lORk8="
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "REVDT0RFUl9UWVBF::MA==::RGVjb2RlciB0eXBl"
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "REVGQVVMVF9DSEFOTkVM::MA==::RGVmYXVsdCBjaGFubmVs"
 set_global_assignment -entity "hps_system_mm_interconnect_0_router" -library "hps_system" -name IP_COMPONENT_PARAMETER "REVGQVVMVF9XUl9DSEFOTkVM::LTE=::RGVmYXVsdCB3ciBjaGFubmVs"
@@ -433,17 +433,17 @@ set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_sys
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVZfREFUQV9IT0xE::MA==::SG9sZCB0aW1l"
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVZfVElNSU5HX1VOSVRT::MQ==::VGltaW5nIHVuaXRz"
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1JFQUREQVRB::MQ==::VXNlIHJlYWRkYXRh"
-set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1dSSVRFREFUQQ==::MA==::VXNlIHdyaXRlZGF0YQ=="
+set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1dSSVRFREFUQQ==::MQ==::VXNlIHdyaXRlZGF0YQ=="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1JFQUQ=::MQ==::VXNlIHJlYWQ="
-set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1dSSVRF::MA==::VXNlIHdyaXRl"
+set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1dSSVRF::MQ==::VXNlIHdyaXRl"
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0JFR0lOQlVSU1RUUkFOU0ZFUg==::MA==::VXNlIGJlZ2luYnVyc3R0cmFuc2Zlcg=="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0JFR0lOVFJBTlNGRVI=::MA==::VXNlIGJlZ2ludHJhbnNmZXI="
-set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0JZVEVFTkFCTEU=::MA==::VXNlIGJ5dGVlbmFibGU="
+set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0JZVEVFTkFCTEU=::MQ==::VXNlIGJ5dGVlbmFibGU="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0NISVBTRUxFQ1Q=::MA==::VXNlIGNoaXBzZWxlY3Q="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0FERFJFU1M=::MQ==::VXNlIGFkZHJlc3M="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0JVUlNUQ09VTlQ=::MA==::VXNlIGJ1cnN0Y291bnQ="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1JFQUREQVRBVkFMSUQ=::MA==::VXNlIHJlYWRkYXRhdmFsaWQ="
-set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1dBSVRSRVFVRVNU::MA==::VXNlIHdhaXRyZXF1ZXN0"
+set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1dBSVRSRVFVRVNU::MQ==::VXNlIHdhaXRyZXF1ZXN0"
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX1dSSVRFQllURUVOQUJMRQ==::MA==::VXNlIHdyaXRlYnl0ZWVuYWJsZQ=="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0xPQ0s=::MA==::VXNlIGxvY2s="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "VVNFX0FWX0NMS0VO::MA==::VXNlIGNvbXBvbmVudCBjbGtlbg=="
@@ -476,11 +476,11 @@ set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_sys
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVZfV1JJVEVfV0FJVF9DWUNMRVM=::MA==::QVZfV1JJVEVfV0FJVF9DWUNMRVM="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVZfU0VUVVBfV0FJVF9DWUNMRVM=::MA==::QVZfU0VUVVBfV0FJVF9DWUNMRVM="
 set_global_assignment -entity "altera_merlin_slave_translator" -library "hps_system" -name IP_COMPONENT_PARAMETER "QVZfREFUQV9IT0xEX0NZQ0xFUw==::MA==::QVZfREFUQV9IT0xEX0NZQ0xFUw=="
-set_global_assignment -entity "simple_reg" -library "hps_system" -name IP_COMPONENT_NAME "c2ltcGxlX3JlZw=="
-set_global_assignment -entity "simple_reg" -library "hps_system" -name IP_COMPONENT_DISPLAY_NAME "c2ltcGxlX3JlZw=="
-set_global_assignment -entity "simple_reg" -library "hps_system" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
-set_global_assignment -entity "simple_reg" -library "hps_system" -name IP_COMPONENT_INTERNAL "Off"
-set_global_assignment -entity "simple_reg" -library "hps_system" -name IP_COMPONENT_VERSION "MS4w"
+set_global_assignment -entity "reg_block" -library "hps_system" -name IP_COMPONENT_NAME "cmVnX2Jsb2Nr"
+set_global_assignment -entity "reg_block" -library "hps_system" -name IP_COMPONENT_DISPLAY_NAME "cmVnX2Jsb2Nr"
+set_global_assignment -entity "reg_block" -library "hps_system" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "reg_block" -library "hps_system" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "reg_block" -library "hps_system" -name IP_COMPONENT_VERSION "MS4w"
 set_global_assignment -entity "hps_system_hps_0" -library "hps_system" -name IP_COMPONENT_NAME "aHBzX3N5c3RlbV9ocHNfMA=="
 set_global_assignment -entity "hps_system_hps_0" -library "hps_system" -name IP_COMPONENT_DISPLAY_NAME "QXJyaWEgVi9DeWNsb25lIFYgSGFyZCBQcm9jZXNzb3IgU3lzdGVt"
 set_global_assignment -entity "hps_system_hps_0" -library "hps_system" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
@@ -6194,7 +6194,7 @@ set_global_assignment -library "hps_system" -name SYSTEMVERILOG_FILE [file join 
 set_global_assignment -library "hps_system" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "submodules/altera_merlin_burst_uncompressor.sv"]
 set_global_assignment -library "hps_system" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "submodules/altera_merlin_axi_master_ni.sv"]
 set_global_assignment -library "hps_system" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "submodules/altera_merlin_slave_translator.sv"]
-set_global_assignment -library "hps_system" -name VHDL_FILE [file join $::quartus(qip_path) "submodules/simple_reg.vhd"]
+set_global_assignment -library "hps_system" -name VHDL_FILE [file join $::quartus(qip_path) "submodules/reg_block.vhd"]
 set_global_assignment -library "hps_system" -name VERILOG_FILE [file join $::quartus(qip_path) "submodules/hps_system_hps_0.v"]
 set_global_assignment -library "hps_system" -name VERILOG_FILE [file join $::quartus(qip_path) "submodules/hps_system_hps_0_hps_io.v"]
 set_global_assignment -library "hps_system" -name VERILOG_FILE [file join $::quartus(qip_path) "submodules/hps_sdram.v"]

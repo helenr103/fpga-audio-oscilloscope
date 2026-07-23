@@ -164,11 +164,6 @@ module hps_system_mm_interconnect_0_router
 
 
 
-    // -------------------------------------------------------
-    // Write and read transaction signals
-    // -------------------------------------------------------
-    wire read_transaction;
-    assign read_transaction  = sink_data[PKT_TRANS_READ];
 
 
     hps_system_mm_interconnect_0_router_default_decode the_default_decode(
@@ -188,11 +183,11 @@ module hps_system_mm_interconnect_0_router
         // Sets the channel and destination ID based on the address
         // --------------------------------------------------
            
-         if (read_transaction) begin
+         
           // ( 0 .. 10 )
           src_channel = 2'b1;
           src_data[PKT_DEST_ID_H:PKT_DEST_ID_L] = 0;
-	     end
+	     
         
 
 end
