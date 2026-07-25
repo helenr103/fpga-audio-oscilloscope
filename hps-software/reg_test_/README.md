@@ -1,4 +1,4 @@
-\# reg\_test
+# reg\_test
 
 
 
@@ -8,7 +8,7 @@ HPS and the custom FPGA Avalon-MM register block.
 
 
 
-\## Purpose
+## Purpose
 
 
 
@@ -32,7 +32,7 @@ It verifies:
 
 
 
-\## Build
+## Build
 
 
 
@@ -44,7 +44,7 @@ make
 
 
 
-\## Run
+## Run
 
 
 
@@ -60,7 +60,7 @@ Copy the executable to the DE1-SoC Linux system and execute:
 
 
 
-\## Expected Output
+## Expected Output
 
 
 
@@ -82,7 +82,7 @@ Trigger Level    = 512
 
 
 
-\## Related Hardware
+## Related Hardware
 
 
 

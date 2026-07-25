@@ -1,4 +1,4 @@
-\# HPS Software - Simple Register Test
+# HPS Software - Simple Register Test
 
 
 
@@ -6,7 +6,7 @@ This folder contains the first ARM Linux application used to test communication 
 
 
 
-\## Hardware Connection
+## Hardware Connection
 
 
 
@@ -20,9 +20,9 @@ The FPGA design contains a custom Avalon-MM slave:
 
 \- Address:
 
-&#x20; - HPS Lightweight Bridge: `0xFF200000`
+- HPS Lightweight Bridge: `0xFF200000`
 
-&#x20; - Peripheral offset: `0x00000000`
+- Peripheral offset: `0x00000000`
 
 
 
@@ -30,7 +30,7 @@ Therefore the ARM processor reads the FPGA register at: 0xFF200000
 
 
 
-\## Purpose
+## Purpose
 
 
 
@@ -54,7 +54,7 @@ simple\_reg VHDL peripheral
 
 
 
-\## Building
+## Building
 
 
 
@@ -73,6 +73,4 @@ This creates:
 
 
 simple\_reg\_test
-
-
 
