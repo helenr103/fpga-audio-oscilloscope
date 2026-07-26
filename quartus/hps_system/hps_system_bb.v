@@ -1,6 +1,8 @@
 
 module hps_system (
 	clk_clk,
+	sample_ram_bridge_0_ram_interface_ram_rd_addr,
+	sample_ram_bridge_0_ram_interface_ram_rd_data,
 	memory_mem_a,
 	memory_mem_ba,
 	memory_mem_ck,
@@ -19,6 +21,8 @@ module hps_system (
 	memory_oct_rzqin);	
 
 	input		clk_clk;
+	output	[9:0]	sample_ram_bridge_0_ram_interface_ram_rd_addr;
+	input	[11:0]	sample_ram_bridge_0_ram_interface_ram_rd_data;
 	output	[12:0]	memory_mem_a;
 	output	[2:0]	memory_mem_ba;
 	output		memory_mem_ck;

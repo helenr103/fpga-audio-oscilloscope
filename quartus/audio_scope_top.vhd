@@ -95,6 +95,10 @@ architecture rtl of audio_scope_top is
   -- ram read
   signal rd_addr : std_logic_vector(9 downto 0);
   signal rd_data : std_logic_vector(11 downto 0);
+  
+  -- HPS sample RAM bridge																	
+  signal hps_ram_addr : std_logic_vector(9 downto 0);
+  signal hps_ram_data : std_logic_vector(11 downto 0);
 
   -- controls
   signal sw_s          : std_logic_vector(9 downto 0);
@@ -189,7 +193,12 @@ begin
     generic map(ADDR_W => 10, DATA_W => 12)
     port map(clk => clk25,
              we => wr_en, wr_addr => wr_addr, wr_data => wr_data,
-             rd_addr => rd_addr, rd_data => rd_data);
+				 
+				 -- VGA renderer
+             rd_addr => rd_addr, rd_data => rd_data,
+				 
+				 -- HPS bridge																		
+				 hps_rd_addr => hps_ram_addr, hps_rd_data => hps_ram_data);
 
   -- ---- renderer ----
   u_ren : entity work.renderer
@@ -221,7 +230,7 @@ begin
   LEDR(8 downto 3) <= (others => '0');
   LEDR(9)          <= codec_done;
   
-   -- ---- HPS system ----
+  -- ---- HPS system ----
   hps_inst : entity hps_system.hps_system
     port map(
 		-- Clock
@@ -242,7 +251,11 @@ begin
       memory_mem_dqs_n   => HPS_DDR_DQS_N,
       memory_mem_odt     => HPS_DDR_ODT,
       memory_mem_dm      => HPS_DDR_DM,
-      memory_oct_rzqin   => HPS_DDR_RZQ
+      memory_oct_rzqin   => HPS_DDR_RZQ,
+		
+		-- sample RAM bridge interface													
+		sample_ram_bridge_0_ram_interface_ram_rd_addr => hps_ram_addr,
+		sample_ram_bridge_0_ram_interface_ram_rd_data => hps_ram_data
 	);
 
   
