@@ -25,16 +25,19 @@ class Oscilloscope(QWidget):
 
     def update_plot(self):
 
-        samples = 1024
+        # Load FPGA samples
+        samples = np.loadtxt(
+            "samples.txt",
+            dtype=int
+        )
 
-        t = np.arange(samples)
+        # Sample index
+        t = np.arange(len(samples))
 
-        # fake 1 kHz sine wave
-        waveform = 2048 + 500*np.sin(2*np.pi*t/50)
-
+        # Plot real waveform
         self.plot.plot(
             t,
-            waveform,
+            samples,
             clear=True
         )
 

@@ -57,25 +57,41 @@ int main()
 
 
 
-    // Output CSV format for Python
-    for(int i=0;i<NUM_SAMPLES;i++)
+    // Open output file
+    FILE *file = fopen("samples.txt", "w");
+
+    if(file == NULL)
     {
-        *ram_addr = i;
-
-        printf("%d", *ram_data & 0xFFF);
-
-        if(i != NUM_SAMPLES-1)
-            printf(",");
-
+        printf("ERROR opening samples.txt\n");
+        return 1;
     }
 
 
-    printf("\n");
+    // Capture samples
+    for(int i = 0; i < NUM_SAMPLES; i++)
+    {
+        // tell FPGA which sample address to read
+        *ram_addr = i;
+
+
+        // read 12-bit sample
+        uint32_t sample = (*ram_data) & 0xFFF;
+
+
+        // write one sample per line
+        fprintf(file, "%d\n", sample);
+    }
+
+
+    fclose(file);
 
 
     munmap(virtual_base, HW_REGS_SPAN);
     close(fd);
 
 
+    printf("Captured %d samples\n", NUM_SAMPLES);
+
+    
     return 0;
 }
