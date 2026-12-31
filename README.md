@@ -112,7 +112,7 @@ python scope_gui.py
 
 - **Seam in captured waveforms:** the FPGA writes to a circular buffer continuously, and `scope_capture` reads it in memory order starting at address 0. Where the newest sample sits next to the oldest one, the waveform can jump (visible near sample 90 in the screenshot). The planned fix is to freeze the buffer during a read and reorder the samples from oldest to newest.
 - Connect the control and trigger registers so the scope can be controlled from the PC
-- Replace the manual file copy with TCP transfer
+- Stream captures over TCP so the Python GUI updates live, instead of copying files manually
 - Add a Hann window and dBFS scale to the FFT
 
 ## License
