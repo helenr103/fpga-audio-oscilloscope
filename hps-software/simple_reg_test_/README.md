@@ -1,76 +1,25 @@
-# HPS Software - Simple Register Test
+# Simple Register Test
 
+The first HPS-to-FPGA communication test for this project. It reads one fixed value from a minimal Avalon-MM peripheral.
 
+`simple_reg` has since been replaced by `reg_block` in the Platform Designer system, so this program is kept as a record of the bring-up process. Use `reg_test` to check the current design.
 
-This folder contains the first ARM Linux application used to test communication between the DE1-SoC HPS and a custom FPGA Avalon-MM peripheral.
+## Hardware
 
+- Peripheral: `quartus/simple_reg.vhd`
+- Register value: `0x00000041` ("A")
+- Address: `0xFF200000` (lightweight bridge base, offset `0x00`)
 
+## Data path
 
-## Hardware Connection
+```
+simple_reg -> Avalon-MM -> lightweight bridge -> ARM Cortex-A9 (Linux)
+```
 
-
-
-The FPGA design contains a custom Avalon-MM slave:
-
-
-
-\- Component: `simple\_reg\_0`
-
-\- Register value: `0x00000041` ('A')
-
-\- Address:
-
-- HPS Lightweight Bridge: `0xFF200000`
-
-- Peripheral offset: `0x00000000`
-
-
-
-Therefore the ARM processor reads the FPGA register at: 0xFF200000
-
-
-
-## Purpose
-
-
-
-This program verifies:
-
-
-
-ARM Cortex-A9 (Linux)
-
-|
-
-| HPS-to-FPGA Lightweight AXI Bridge
-
-|
-
-Avalon-MM Slave
-
-|
-
-simple\_reg VHDL peripheral
-
-
-
-## Building
-
-
-
-From the `hps-software` directory:
-
-
+## Build
 
 ```bash
-
 make
+```
 
-
-
-This creates:
-
-
-
-simple\_reg\_test
-
+This creates `simple_reg_test`.

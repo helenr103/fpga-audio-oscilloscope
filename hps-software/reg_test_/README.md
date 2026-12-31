@@ -1,94 +1,35 @@
-# reg\_test
+# Register Block Test
 
+Linux test program that checks communication between the HPS and the custom `reg_block` peripheral over the lightweight HPS-to-FPGA bridge, using `/dev/mem`.
 
+## What it checks
 
-A simple ARM Linux test application for verifying communication between the
+- Reading the ID register
+- Writing and reading back the Control register
+- Reading the Status register
+- Writing and reading back the Trigger Level register
 
-HPS and the custom FPGA Avalon-MM register block.
-
-
-
-## Purpose
-
-
-
-This program runs on the ARM Cortex-A9 processor under Linux and accesses the
-
-FPGA peripheral through the HPS Lightweight (LW) bridge using `/dev/mem`.
-
-
-
-It verifies:
-
-
-
-\- Reading the ID register
-
-\- Writing and reading back the Control register
-
-\- Reading the Status register
-
-\- Writing and reading back the Trigger Level register
-
-
-
-## Build
-
-
+## Build and run
 
 ```bash
-
 make
-
 ```
 
-
-
-## Run
-
-
-
-Copy the executable to the DE1-SoC Linux system and execute:
-
-
+Copy `reg_test` to the DE1-SoC, then run:
 
 ```bash
-
-./reg\_test
-
+./reg_test
 ```
 
-
-
-## Expected Output
-
-
-
-Example:
-
-
+## Expected output
 
 ```
-
 ID Register      = 0x4F53434F
-
 Control Register = 0xA5A5A5A5
-
 Status Register  = 0x00000000
-
 Trigger Level    = 512
-
 ```
 
+## Related hardware
 
-
-## Related Hardware
-
-
-
-\- `quartus/reg\_block.vhd`
-
-\- Intel Platform Designer (Avalon-MM slave)
-
-\- HPS Lightweight Bridge
-
+`quartus/reg_block.vhd`, an Avalon-MM slave at bridge offset `0x00`.

@@ -5,7 +5,7 @@ use ieee.numeric_std.all;
 entity simple_reg is
     port (
         clock_sink_clk            : in  std_logic;
-        reset_sink_reset          : in  std_logic; -- previously called reset_n (active-low)
+        reset_sink_reset          : in  std_logic; -- active high; not used because this block stores nothing
 
         avalon_slave_0_address    : in  std_logic_vector(1 downto 0);
         avalon_slave_0_read       : in  std_logic;
@@ -32,7 +32,7 @@ begin
     avalon_slave_0_readdata <= REG_A when avalon_slave_0_read = '1'
                                else (others => '0');
 
-    -- Ignore writes (but port must exist)
-    -- You can add write logic later if needed.
+    -- Read-only test register: writes are ignored, but the Avalon-MM
+    -- write ports are still required by the interface.
 
 end architecture rtl;

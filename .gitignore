@@ -6,7 +6,9 @@
 
 # Simulation generated files
 **/simulation/
-# (remove this if later we want to store our own testbenches here)
+
+# Python cache
+__pycache__/
 
 # Quartus temporary files
 *.bak

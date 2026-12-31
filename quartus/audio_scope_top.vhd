@@ -1,15 +1,15 @@
 -- audio_scope_top.vhd
 -- DE1-SoC audio oscilloscope. Input comes from the Wolfson WM8731 24-bit CODEC
--- (line-in by default) instead of the LTC2308.
+-- (line-in by default).
 --
 -- Clocking (no PLL): CLOCK_50 -> clk25 (/2, system + VGA pixel clock)
 --                              -> AUD_XCK (/4 = 12.5 MHz, CODEC master clock)
 -- The WM8731 is the I2S master (it generates BCLK/LRCK); the FPGA configures it
 -- over I2C and receives the audio stream. Effective sample rate ~= 48.8 kHz
 -- (12.5 MHz / 256). Audio samples are signed; they are recentred to feed the
--- existing unsigned-centred 12-bit acquisition/render datapath.
+-- unsigned-centred 12-bit acquisition/render datapath.
 --
--- Controls (unchanged from the LTC2308 version):
+-- Controls:
 --   SW0 run/hold | SW1 edge (0 rising) | SW7..2 trigger level | SW9..8 gain
 --   KEY0 single/re-arm | KEY3 reset
 --   LEDR0 run | LEDR1 armed | LEDR2 triggered | LEDR9 codec configured
@@ -50,7 +50,7 @@ entity audio_scope_top is
     -- I2C control bus (shared audio/TV; FPGA owns it by default)
     FPGA_I2C_SCLK : out   std_logic;
     FPGA_I2C_SDAT : inout std_logic;
-	 -- NEW HPS DDR3 interface
+	 -- HPS DDR3 interface
     HPS_DDR_ADDR       : out std_logic_vector(12 downto 0);
     HPS_DDR_BA         : out std_logic_vector(2 downto 0);
     HPS_DDR_CK         : out std_logic;

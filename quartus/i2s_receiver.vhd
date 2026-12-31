@@ -7,8 +7,8 @@
 -- faster) system clock. Configured for LEFT-JUSTIFIED data, so the MSB is valid
 -- on the first BCLK rising edge after each LRCK transition.
 --
--- Captures the LEFT channel once per frame (~fs). If your signal turns out to
--- be on the other channel, flip the "lrck_sync(2) = '1'" test below.
+-- Captures the LEFT channel once per frame (~fs). To capture the right channel
+-- instead, invert the "lrck_sync(2) = '1'" test below.
 library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
