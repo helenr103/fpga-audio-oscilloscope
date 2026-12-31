@@ -48,7 +48,7 @@ flowchart LR
 | Time domain (zero crossings) | 476.6 Hz | -0.3% |
 | FFT peak | 476.8 Hz | -0.3% |
 
-With 1024 samples, each FFT bin is about 47.7 Hz wide, so this tone happens to fall almost exactly on a bin. For other tones, the time-domain estimate is the more precise of the two.
+With 1024 samples, each FFT bin is about 47.7 Hz wide, so this tone happens to fall almost exactly on a bin. For other clean, single tones, the time-domain estimate is usually the more precise of the two.
 
 ## Board controls
 
